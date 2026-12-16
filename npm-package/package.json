@@ -23,7 +23,7 @@
     "project-management"
   ],
   "author": "Steve Yegge",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/gastownhall/beads.git",
@@ -50,6 +50,7 @@
     "bin/",
     "scripts/",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-MIT"
   ]
 }

@@ -156,6 +156,8 @@ archives:
         format: zip
     files:
       - LICENSE
+      - LICENSE-MIT
+      - NOTICE
       - README.md
       - CHANGELOG.md
 

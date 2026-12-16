@@ -125,7 +125,7 @@ the loop — every scenario uses embedded Dolt in its own tempdir.
 ## The harness
 
 The Rust crate under `harness/` is a self-contained conformance rig
-(MIT OR Apache-2.0). It builds two binaries — `capture_golden` (records the
+(Apache-2.0). It builds two binaries — `capture_golden` (records the
 reference `bd`'s per-step traces) and `scoreboard` (replays every scenario against
 the candidate `bd` and diffs it against the goldens). Goldens are re-captured from
 the reference build into `harness/testdata/golden/` (git-ignored) on **every** run,

@@ -121,4 +121,4 @@ Issues and PRs welcome for:
 
 ## License
 
-MIT (same as beads)
+Apache-2.0 for Feads; the upstream Beads MIT notice is retained in LICENSE-MIT for inherited portions.

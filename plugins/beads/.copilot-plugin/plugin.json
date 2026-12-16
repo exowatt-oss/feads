@@ -7,7 +7,7 @@
     "url": "https://github.com/steveyegge"
   },
   "repository": "https://github.com/gastownhall/beads",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/gastownhall/beads",
   "keywords": [
     "issue-tracker",

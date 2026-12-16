@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/gastownhall/beads",
   "repository": "https://github.com/gastownhall/beads",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": [
     "issue-tracker",
     "task-management",

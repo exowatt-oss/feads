@@ -9,7 +9,7 @@ description: >
 allowed-tools: "Read,Bash(bd:*)"
 version: "0.60.0"
 author: "Steve Yegge <steve.yegge@gmail.com>"
-license: "MIT"
+license: "Apache-2.0"
 compatible-with: [claude-code, codex]
 tags: [issue-tracking, task-management, multi-session, dependencies]
 ---

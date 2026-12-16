@@ -2,7 +2,7 @@
 name = "bd-conformance"
 version = "0.0.0"
 edition = "2021"
-license = "MIT OR Apache-2.0"
+license = "Apache-2.0"
 
 # Standalone conformance harness for Oracle A — the bd refactor-safety
 # differential (see PROVENANCE.md). It is intentionally out-of-workspace: concrete

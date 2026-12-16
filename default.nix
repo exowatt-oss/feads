@@ -37,7 +37,7 @@ buildGoModule {
   meta = with lib; {
     description = "beads (bd) - An issue tracker designed for AI-supervised coding workflows";
     homepage = "https://github.com/gastownhall/beads";
-    license = licenses.mit;
+    license = licenses.asl20;
     mainProgram = "bd";
     maintainers = [ ];
   };

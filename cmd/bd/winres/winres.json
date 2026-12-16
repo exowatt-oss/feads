@@ -20,7 +20,7 @@
             "FileDescription": "beads - AI-supervised issue tracker",
             "FileVersion": "1.1.0",
             "InternalName": "bd",
-            "LegalCopyright": "Copyright (c) 2024-2026 Steve Yegge. MIT License.",
+            "LegalCopyright": "Copyright (c) 2024-2026 Steve Yegge. Apache-2.0 License.",
             "OriginalFilename": "bd.exe",
             "ProductName": "beads",
             "ProductVersion": "1.1.0"

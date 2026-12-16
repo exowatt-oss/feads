@@ -18,7 +18,7 @@ The Rust sources under `src/` are a self-contained conformance harness for `bd`:
   (`ORACLE_CANDIDATE`), diffs each against its golden, and prints the in-scope
   pass/fail scoreboard.
 
-Licensed MIT OR Apache-2.0.
+Licensed Apache-2.0.
 
 ## How goldens are handled
 

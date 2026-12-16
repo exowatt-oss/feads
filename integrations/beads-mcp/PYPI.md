@@ -144,6 +144,7 @@ If files are missing from the built package, create a `MANIFEST.in`:
 ```
 include README.md
 include LICENSE
+include LICENSE-MIT
 recursive-include src/beads_mcp *.py
 ```
 

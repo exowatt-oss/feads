@@ -1,8 +1,11 @@
-Copyright (c) 2026 Exowatt, Inc. (modifications)
+Feads
+Copyright 2026 Exowatt, Inc.
 
-Feads is a fork of Beads: https://github.com/gastownhall/beads
-Inherited work is Copyright (c) 2025 Beads Contributors, under the MIT License.
-The upstream LICENSE is retained verbatim; neither project endorses the other.
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Feads is derived from Beads (https://github.com/gastownhall/beads), Copyright (c) 2025 Beads Contributors, licensed under the MIT License. That copyright and permission notice is retained in LICENSE-MIT and continues to apply to the portions taken from Beads.
+
+Neither project endorses the other.
 
 The optional UI includes code derived from beads-ui by Maximilian Antoni:
 https://github.com/mantoni/beads-ui — Copyright (c) 2025 Maximilian Antoni,

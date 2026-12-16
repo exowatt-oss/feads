@@ -2,7 +2,7 @@
 
 Feads is a locally runnable issue and agent-work tracker, forked from [Beads](https://github.com/gastownhall/beads). Its optional dashboard derives from [beads-ui](https://github.com/mantoni/beads-ui). The `bd` command and Go module retain Beads compatibility names; Feads adds board/agent coordination features. This fork is not endorsed by either upstream maintainer.
 
-![Status: maintained](https://img.shields.io/badge/status-maintained-brightgreen) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![Status: maintained](https://img.shields.io/badge/status-maintained-brightgreen) ![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)
 
 Created at [Exowatt](https://exowatt.com).
 
@@ -47,7 +47,7 @@ Local mode is the default. Opt in to a Dolt server with `bd init --server` only 
 
 ## License
 
-[MIT](LICENSE), retaining the copyright of the Beads contributors. Exowatt's modifications are also MIT. See [NOTICE](NOTICE), [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) and the OFL notices alongside bundled fonts in `ui/app/fonts/`.
+[Apache-2.0](LICENSE) applies to Feads. The copyright and permission notice for portions inherited from Beads (Copyright (c) 2025 Beads Contributors) is retained in [LICENSE-MIT](LICENSE-MIT) and continues to apply to those portions. See [NOTICE](NOTICE), [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) and the OFL notices alongside bundled fonts in `ui/app/fonts/`.
 
 ## Contributing
 

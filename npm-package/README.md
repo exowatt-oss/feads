@@ -1,7 +1,7 @@
 # @beads/bd - Beads Issue Tracker
 
 [![npm version](https://img.shields.io/npm/v/@beads/bd)](https://www.npmjs.com/package/@beads/bd)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
 **Give your coding agent a memory upgrade**
 
@@ -116,7 +116,7 @@ This npm package wraps the native bd binary rather than using WebAssembly becaus
 
 ## License
 
-MIT - See [LICENSE](LICENSE) for details.
+Apache-2.0 - See [LICENSE](LICENSE). The MIT notice for portions inherited from Beads is retained in [LICENSE-MIT](LICENSE-MIT).
 
 ## Support
 

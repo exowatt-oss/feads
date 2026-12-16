@@ -17,7 +17,8 @@ npm-package/
 │   ├── postinstall.js       # Downloads platform-specific binary
 │   └── test.js              # Package verification tests
 ├── README.md                # Package documentation
-├── LICENSE                  # MIT license
+├── LICENSE                  # Apache-2.0 license
+├── LICENSE-MIT              # Beads upstream MIT notice
 ├── .npmignore               # Files to exclude from npm package
 ├── PUBLISHING.md            # Publishing guide
 ├── CLAUDE_CODE_WEB.md       # Claude Code for Web integration guide

@@ -367,4 +367,4 @@ Found a bug or have a feature idea? Create an issue in the beads repository!
 
 ## License
 
-MIT License - see LICENSE file in the repository.
+Apache-2.0 - see LICENSE. The MIT notice for inherited Beads portions is retained in LICENSE-MIT.
